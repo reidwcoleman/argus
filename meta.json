@@ -1,0 +1,50 @@
+{
+ "feeds": {
+  "mil.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 3298
+  },
+  "fires.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 365982
+  },
+  "storms.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 40
+  },
+  "gnss.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 34684
+  },
+  "landing-point-geo.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 361659
+  },
+  "cable-geo.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 756234
+  },
+  "news.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 108887
+  },
+  "flights.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 1150223
+  },
+  "cameras.json": {
+   "ok": true,
+   "at": 1798916942540,
+   "bytes": 4676375
+  }
+ },
+ "updated": 1798916942540
+}
